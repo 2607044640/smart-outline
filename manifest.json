@@ -1,0 +1,10 @@
+{
+	"id": "smart-outline",
+	"name": "Smart Outline",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Unified smart hotkey to force open Outline view, toggle Reading Mode, and integrate with Zen modes.",
+	"author": "Antigravity",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
